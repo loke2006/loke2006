@@ -13,6 +13,7 @@ I build multi-agent LLM systems, real-time data pipelines and full-stack web app
 </p>
 
 ## What I'm working on
+- Full-Stack websites with AI chat bot
 - Multi-agent LLM pipelines and distributed systems (Kafka, Docker, Kubernetes)
 - Backend APIs with FastAPI and Django
 - Exploring cloud and ML infrastructure on Google Cloud
